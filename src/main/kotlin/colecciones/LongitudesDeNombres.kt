@@ -1,7 +1,5 @@
 package colecciones
 
-import kotlin.math.sign
-
 fun main() {
     println(longitudDeNombres(listOf("Ana", "Luis", "Marta")))
 }
